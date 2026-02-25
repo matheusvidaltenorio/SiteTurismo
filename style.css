@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+    --font-principal: 'Open Sans', sans-serif;
+}
+
+#container {
+  width: 1120px;
+  margin: auto;
+  font-size: 16px;
+  font-family: var(--font-principal);
+  
+}
+
+header > #title-page > h1 {
+  margin-top: 8px;
+  margin-bottom: 40px;
+  
+}
+
+header > #img-desc > img {
+  margin-bottom: 24px;
+}
+
+header > #img-desc > p {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+p {
+  font-weight: 400;
+  color: #696969;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+.text-red {
+  font-weight: bold;
+  color: #E95E10 ;
+}
+
+#title-list {
+  margin-top: 64px;
+  margin-bottom: 16px
+
+}
+
+#title-list > hr {
+  margin-bottom: 64px;
+}
+
+#title-list > h2 {
+  margin-bottom: 8px;
+}
+#content-list > ol > section > img {
+  margin-top: 48px;
+  margin-bottom: 20px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #D9D9D9;
+}
+
+main > hr{
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+main > hr + p {
+  text-align: center;
+}
+
+footer { 
+  margin-top: 65px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+footer > img {
+  vertical-align: middle;
+}
+
+ul > li {
+  color:#591B98 ;
+  font-weight: bold;
+}
+
+ul > li + li  {
+  color:#E5245E ;
+  font-weight: bold;
+}
+
+ul > li + li + li  {
+  color:#E95E10 ;
+  font-weight: bold;
+}
+
+section + p + p {
+  font-weight: bold;
+}
+
+main > #content-list > ol > section > p + p{
+  margin-top: 20px;
+  margin-bottom: -20px;
+  font-weight: bold;
+}
+
+ul  {
+  margin-top: 20px;
+  margin-left: 20px;
+  list-style: disc;
+}
+
